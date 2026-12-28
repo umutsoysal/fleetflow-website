@@ -12,15 +12,15 @@ Use Node.js 22 or newer. From the website directory, run `npm ci` and `npm run d
 
 ## Store listing links
 
-Deploy this directory to a Next.js host. Use the public HTTPS domain followed by each path below.
+GitHub Actions publishes the static site on pushes to `main`. To reproduce the Pages build locally, run `NEXT_PUBLIC_BASE_PATH=/fleetflow-website npm run build`. The exported site is in `out/`.
 
-| Path | Purpose |
+| Live URL | Purpose |
 | --- | --- |
-| `/` | Product or marketing URL |
-| `/support` | Support URL, setup instructions, and email |
-| `/privacy` | Privacy policy URL |
-| `/privacy#deletion` | Local data controls and deletion requests |
-| `/terms` | Terms of use and data limitations |
+| [/](https://umutsoysal.github.io/fleetflow-website/) | Product or marketing URL |
+| [/support/](https://umutsoysal.github.io/fleetflow-website/support/) | Support URL, setup instructions, and email |
+| [/privacy/](https://umutsoysal.github.io/fleetflow-website/privacy/) | Privacy policy URL |
+| [/privacy/#deletion](https://umutsoysal.github.io/fleetflow-website/privacy/#deletion) | Local data controls and deletion requests |
+| [/terms/](https://umutsoysal.github.io/fleetflow-website/terms/) | Terms of use and data limitations |
 
 Before submission, test the public URLs without signing in. Verify the support inbox, email retention practices, hosting logs, and policy text against the released app. Keep the in-app privacy information, store disclosures, and website consistent. The current app has no user accounts. Revisit deletion requirements if that changes.
 

@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, Smartphone, X } from "lucide-react";
+import { asset } from "./site";
 
 const screens = [
   { name: "Race dashboard", src: "/dashboard-ipad.png", width: 2048, height: 2732,
@@ -31,7 +32,7 @@ export function Preview() {
       }}>
         <div className="gallery">
           <button className="close" aria-label="Close preview" onClick={() => dialog.current?.close()}><X/></button>
-          <Image src={screen.src} alt={screen.alt} width={screen.width} height={screen.height} unoptimized/>
+          <Image src={asset(screen.src)} alt={screen.alt} width={screen.width} height={screen.height} unoptimized/>
           <div className="flex items-center justify-between gap-3">
             <button aria-label="Previous screenshot" onClick={() => step(-1)}><ChevronLeft/></button>
             <span aria-live="polite">{screen.name} · {index + 1}/{screens.length}</span>

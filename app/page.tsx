@@ -1,6 +1,7 @@
 import { ArrowDown, ArrowRight, Gauge, Navigation, Radar, Sailboat } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { asset } from "./site";
 import { Preview } from "./preview";
 
 const features = [
@@ -18,7 +19,7 @@ const steps = [
 function RacePhoto() {
   return (
     <div className="photo" aria-hidden="true">
-      <Image src="/regatta.webp" alt="" fill unoptimized preload/>
+      <Image src={asset("/regatta.webp")} alt="" fill unoptimized preload/>
       {/* Sample speeds are illustrative. Each leader is anchored to a hull in the photo. */}
       {["9.9", "8.4", "14.2"].map(speed => (
         <div key={speed} className="target">
@@ -70,8 +71,8 @@ export default function Home() {
             <Link href="/support" className="inline-flex items-center gap-2 text-link">Get setup help <ArrowRight size={18}/></Link>
           </div>
           <div className="devices">
-            <Image className="tablet" src="/dashboard-ipad.png" alt="FleetFlow map and boat roster on a tablet" width={2048} height={2732} unoptimized/>
-            <Image className="phone" src="/fleet-manager-iphone.png" alt="Selecting competitors in Fleet Manager on a phone" width={1320} height={2868} unoptimized/>
+            <Image className="tablet" src={asset("/dashboard-ipad.png")} alt="FleetFlow map and boat roster on a tablet" width={2048} height={2732} unoptimized/>
+            <Image className="phone" src={asset("/fleet-manager-iphone.png")} alt="Selecting competitors in Fleet Manager on a phone" width={1320} height={2868} unoptimized/>
           </div>
         </div>
       </section>

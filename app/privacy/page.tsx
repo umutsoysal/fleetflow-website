@@ -21,7 +21,7 @@ export default function Privacy() {
       <p>Live positions and recent speed samples are held in memory. Ending the app process clears them. FleetFlow saves connection details, your vessel profile, selected vessel IDs, display and GPS preferences, and tour status on the device between sessions.</p>
       <p>Change these preferences in Settings or Fleet Manager. To remove all local app data, clear FleetFlow’s app storage on Android or choose Delete App on iOS. Offloading the app can preserve data. Device backups may retain copies according to your operating system settings. There is no FleetFlow account to delete.</p>
       <h2>Website and email</h2>
-      <p>This site does not set advertising or analytics cookies. Its host receives ordinary web requests, including IP address and browser information, to deliver the pages. External links open services with their own privacy policies.</p>
+      <p>This site does not set advertising or analytics cookies. The site runs on GitHub Pages. GitHub logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details. External links open services with their own privacy policies.</p>
       <p>If you email us, your email address, message, and attachments go to the FleetFlow support inbox hosted by Google. We use the information to respond to your request. Contact us to request deletion of correspondence. Please avoid sending sensitive vessel or location information.</p>
       <h2>Contact</h2>
       <p>For privacy questions or deletion requests, contact the FleetFlow team at <Contact subject="privacy request"/>.</p>

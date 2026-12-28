@@ -4,6 +4,11 @@ import { ArrowLeft } from "lucide-react";
 export const email = "usailfasttech@gmail.com";
 export const releases = "https://github.com/umutsoysal/FleetFlow/releases/latest";
 
+// Next.js prefixes Link routes automatically, but public image paths need the prefix here.
+export function asset(path: string) {
+  return (process.env.NEXT_PUBLIC_BASE_PATH ?? "") + path;
+}
+
 export function Brand() {
   return (
     <Link className="brand inline-flex items-center gap-2" href="/" aria-label="FleetFlow home">
